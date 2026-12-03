@@ -6,6 +6,8 @@ I built it as the JavaScript checkpoint project for the IT Online Learning JavaS
 
 **Live demo:** https://crouswebco-max.github.io/js-banking-system/ (open the console with F12 to see it working)
 
+**Blog post:** [Building a Simple Banking System with JavaScript Classes](https://juancrous.hashnode.dev/building-a-simple-banking-system-with-javascript-classes)
+
 ## Get the code
 
 ```text
