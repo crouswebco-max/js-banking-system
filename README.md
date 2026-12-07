@@ -8,6 +8,8 @@ I built it as the JavaScript checkpoint project for the IT Online Learning JavaS
 
 **Blog post:** [Building a Simple Banking System with JavaScript Classes](https://juancrous.hashnode.dev/building-a-simple-banking-system-with-javascript-classes)
 
+**Video walkthrough:** https://youtu.be/ge5ESykHb2w
+
 ## Get the code
 
 ```text
